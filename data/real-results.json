@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-26T02:10:12.233Z",
-  "checkedAt": "2026-12-07T18:11:30.043Z",
+  "generatedAt": "2026-12-09T04:06:09.783Z",
+  "checkedAt": "2026-12-09T04:06:09.783Z",
   "competition": "CL",
   "source": "football-data.org",
   "fixtureCount": 144,
@@ -910,9 +910,9 @@
       "matchday": 6,
       "homeId": "VIL",
       "awayId": "SAB",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
+      "homeScore": 4,
+      "awayScore": 2,
+      "status": "FINISHED",
       "utcDate": "2026-12-08T17:45:00Z"
     },
     {
@@ -920,9 +920,9 @@
       "matchday": 6,
       "homeId": "VIK",
       "awayId": "FEY",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "FINISHED",
       "utcDate": "2026-12-08T17:45:00Z"
     },
     {
@@ -930,9 +930,9 @@
       "matchday": 6,
       "homeId": "BAR",
       "awayId": "MCI",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FINISHED",
       "utcDate": "2026-12-08T20:00:00Z"
     },
     {
@@ -940,9 +940,9 @@
       "matchday": 6,
       "homeId": "AVL",
       "awayId": "PSG",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FINISHED",
       "utcDate": "2026-12-08T20:00:00Z"
     },
     {
@@ -950,9 +950,9 @@
       "matchday": 6,
       "homeId": "BAY",
       "awayId": "SLA",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
+      "homeScore": 3,
+      "awayScore": 5,
+      "status": "FINISHED",
       "utcDate": "2026-12-08T20:00:00Z"
     },
     {
@@ -960,9 +960,9 @@
       "matchday": 6,
       "homeId": "NAP",
       "awayId": "BRU",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FINISHED",
       "utcDate": "2026-12-08T20:00:00Z"
     },
     {
@@ -970,9 +970,9 @@
       "matchday": 6,
       "homeId": "ROM",
       "awayId": "SPO",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "FINISHED",
       "utcDate": "2026-12-08T20:00:00Z"
     },
     {
@@ -980,9 +980,9 @@
       "matchday": 6,
       "homeId": "MUN",
       "awayId": "RBL",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FINISHED",
       "utcDate": "2026-12-08T20:00:00Z"
     },
     {
@@ -990,9 +990,9 @@
       "matchday": 6,
       "homeId": "AEK",
       "awayId": "GAL",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
+      "homeScore": 3,
+      "awayScore": 3,
+      "status": "FINISHED",
       "utcDate": "2026-12-08T20:00:00Z"
     },
     {
